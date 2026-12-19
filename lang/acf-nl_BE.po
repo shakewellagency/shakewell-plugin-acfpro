@@ -5466,23 +5466,6 @@ msgstr ""
 "Wijst de tekst toe die wordt weergegeven in de tabellen met berichten en "
 "media lijsten als er geen tags of categorieën beschikbaar zijn."
 
-#: includes/admin/tools/class-acf-admin-tool-export.php:363
-msgid ""
-"The following code can be used to register a local version of the selected "
-"items. Storing field groups, post types, or taxonomies locally can provide "
-"many benefits such as faster load times, version control & dynamic fields/"
-"settings. Simply copy and paste the following code to your theme's "
-"functions.php file or include it within an external file, then deactivate or "
-"delete the items from the ACF admin."
-msgstr ""
-"De volgende code kan worden gebruikt om een lokale versie van de "
-"geselecteerde items te registreren. Het lokaal opslaan van veldgroepen, "
-"berichttypen of taxonomieën kan veel voordelen bieden, zoals snellere "
-"laadtijden, versiebeheer en dynamische velden/instellingen. Kopieer en plak "
-"de volgende code in het functions.php bestand van je thema of neem het op in "
-"een extern bestand, en deactiveer of verwijder vervolgens de items uit de "
-"ACF beheer."
-
 #. translators: %s Plural form of taxonomy name
 #: includes/admin/views/acf-taxonomy/advanced-settings.php:395
 msgid "Separate %s with commas"
@@ -5520,6 +5503,23 @@ msgid ""
 msgstr ""
 "Wijs een hoofdterm toe om een hiërarchie te creëren. De term jazz is "
 "bijvoorbeeld het hoofd van Bebop en Big Band"
+
+#: includes/admin/tools/class-acf-admin-tool-export.php:363
+msgid ""
+"The following code can be used to register a local version of the selected "
+"items. Storing field groups, post types, or taxonomies locally can provide "
+"many benefits such as faster load times, version control & dynamic fields/"
+"settings. Simply copy and paste the following code to your theme's "
+"functions.php file or include it within an external file, then deactivate or "
+"delete the items from the ACF admin."
+msgstr ""
+"De volgende code kan worden gebruikt om een lokale versie van de "
+"geselecteerde items te registreren. Het lokaal opslaan van veldgroepen, "
+"berichttypen of taxonomieën kan veel voordelen bieden, zoals snellere "
+"laadtijden, versiebeheer en dynamische velden/instellingen. Kopieer en plak "
+"de volgende code in het functions.php bestand van je thema of neem het op in "
+"een extern bestand, en deactiveer of verwijder vervolgens de items uit de "
+"ACF beheer."
 
 #: includes/admin/views/acf-taxonomy/advanced-settings.php:925
 msgid "Display a column for the taxonomy on post type listing screens."
